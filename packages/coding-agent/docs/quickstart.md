@@ -127,8 +127,12 @@ npm uninstall -g @earendil-works/pi-coding-agent
 
 If you used the installer, run it again and choose **Uninstall Pi**:
 
-```bash
+```bash tab="macOS / Linux"
 curl -fsSL https://pi.dev/install.sh | sh
+```
+
+```powershell tab="Windows"
+powershell -c "irm https://pi.dev/install.ps1 | iex"
 ```
 
 If you installed Pi with Nix, run:
